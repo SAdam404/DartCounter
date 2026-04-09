@@ -15,3 +15,5 @@ A simple Unity project for a darts counter UI and settings interface.
 ## Notes
 - The project currently uses the Unity Input System package.
 - The UI is built at runtime without requiring prefab assets.
+
+Documentation
